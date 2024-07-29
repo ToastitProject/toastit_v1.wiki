@@ -1,5 +1,5 @@
 ## 📋 관련 페이지
-- 🏠 [Home](https://github.com/ToastitProject/Toastit/wiki)
+### - 🏠 [Home](https://github.com/ToastitProject/Toastit/wiki)
 - 🙏 [브랜치 컨벤션](https://github.com/ToastitProject/Toastit/wiki/Branch-Convension)
 - ✨ [커밋 컨벤션](https://github.com/ToastitProject/Toastit/wiki/Commit-Convension)
 - ⚙️ [데이터 모델링](https://github.com/ToastitProject/Toastit/wiki/Entity-Relationship-Diagram(ERD))
