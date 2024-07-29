@@ -35,6 +35,6 @@
 | Configure | 프로젝트 설정 변경 |
 | Remove | 파일 삭제 및 변경 |
 
-## ex) Feature/resume-crud
+> ## ex) Feature/resume-crud
 
 
