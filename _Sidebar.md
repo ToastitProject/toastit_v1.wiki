@@ -6,8 +6,6 @@
 - 💄 [UI/UX](https://github.com/ToastitProject/Toastit/wiki/Figma(Interface-Design-Tool))
 - 🧾 [요구사항 정의서](https://github.com/ToastitProject/Toastit/wiki/Software-Requirements-Specification(SRS))
 
-<br>
-
 ## 💡 관련 링크
 - 📂 [GitHub Repository](https://github.com/ToastitProject/Toastit) 
 - 🐞 [Issues](https://github.com/ToastitProject/Toastit/issues)
