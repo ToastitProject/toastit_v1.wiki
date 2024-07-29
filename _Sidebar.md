@@ -12,3 +12,5 @@
 - 🔀 [Pull Requests](https://github.com/ToastitProject/Toastit/pulls)
 - 📽️ [Project](https://github.com/orgs/ToastitProject/projects/1)
 - 🗂️ [Wiki](https://github.com/ToastitProject/Toastit/wiki)
+
+<br>
