@@ -62,12 +62,10 @@ config : 설정사항 수정
 `Ref`: 참고할 이슈가 있을 때 사용
 `Related to`: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
 ```
-> ex) Fixes: #45 
-> Related to: #34, #23
 
 <br/>
 
-## 커밋 예시
+## Commit Example
 ```
 Feat: "회원 가입 기능 구현"
 
@@ -80,7 +78,7 @@ Related to: #48, #45
 
 <br/>
 
-## 커밋 메시지 이모지
+## Commit Message Emoji
 | 아이콘 | 설명 |
 | --- | --- |
 | 🎨 | **코드의 구조/형태 개선** |
