@@ -1,1 +1,1 @@
-- [Figma](https://www.figma.com/design/CP4NS4ogDmtTSKP2I8zyQi/%EC%84%B8%EC%83%81%EC%97%90-%EB%82%98%EC%81%9C-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8A%94-%EC%97%86%EB%8B%A4-team-library?node-id=0-1&t=BbgCiu3ekPO07uOf-1)
+- [Figma Link](https://www.figma.com/design/CP4NS4ogDmtTSKP2I8zyQi/%EC%84%B8%EC%83%81%EC%97%90-%EB%82%98%EC%81%9C-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8A%94-%EC%97%86%EB%8B%A4-team-library?node-id=0-1&t=BbgCiu3ekPO07uOf-1)
