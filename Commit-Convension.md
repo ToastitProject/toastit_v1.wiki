@@ -73,7 +73,7 @@ Config : 프로젝트 설정 변경
 
 <br/>
 
-## Commit Example
+## 커밋 예시
 ```
 Feat: "회원 가입 기능 구현"
 
