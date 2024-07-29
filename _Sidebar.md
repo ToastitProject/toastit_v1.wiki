@@ -1,4 +1,4 @@
-## 🗂️ 관련 페이지
+## 📋 관련 페이지
 - 🏠 [Home](https://github.com/ToastitProject/Toastit/wiki)
 - 🙏 [브랜치 컨벤션](https://github.com/ToastitProject/Toastit/wiki/Branch-Convension)
 - ✨ [커밋 컨벤션](https://github.com/ToastitProject/Toastit/wiki/Commit-Convension)
@@ -11,3 +11,6 @@
 - 🐞 [Issues](https://github.com/ToastitProject/Toastit/issues)
 - 📽️ [Project](https://github.com/orgs/ToastitProject/projects/1)
 - 🔀 [Pull Requests](https://github.com/ToastitProject/Toastit/pulls)
+- 🗂️ [Notion]()
+
+<br>
