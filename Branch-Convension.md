@@ -30,6 +30,6 @@
 |-------------|--------|
 |feature| 새로운 기능 추가|
 
-> ## ex) Feature/CICD-Test
+> ## ex) feature/security
 
 
