@@ -3,7 +3,7 @@
 - 🙏 [브랜치 컨벤션](https://github.com/ToastitProject/Toastit/wiki/Branch-Convension)
 - ✨ [커밋 컨벤션](https://github.com/ToastitProject/Toastit/wiki/Commit-Convension)
 - ⚙️ [데이터 모델링](https://github.com/ToastitProject/Toastit/wiki/Entity-Relationship-Diagram(ERD))
-- 💄 [UI/UX](https://github.com/ToastitProject/Toastit/wiki/Figma(Interface-Design-Tool))
+- 💄 [디자인 목업](https://github.com/ToastitProject/Toastit/wiki/Figma(Interface-Design-Tool))
 - 🧾 [요구사항 정의서](https://github.com/ToastitProject/Toastit/wiki/Software-Requirements-Specification(SRS))
 
 ## 💡 관련 링크
