@@ -96,7 +96,7 @@
 - **GitHub Actions:** 각자의 기능을 Repository에 저장하고, CI/CD 파이프라인을 구축하여 자동화된 빌드, 테스트, 배포를 수행할 예정이다.
 - **Jenkins:** 지속적인 통합 및 배포를 위해 사용한다.
 - **AWS(Amazon Web Services):** 클라우드 컴퓨팅 플랫폼으로, 서버 배포 및 이미지 저장소로 활용한다.
-- **GCP(Google Cloud Platform):** 추가적인 클라우드 서비스 활용을 위해 사용한다.
+- **GCP(Google Cloud Platform):** 추가적인 클라우드 서비스 및 API 활용을 위해 사용한다.
 
 <br/>
 
